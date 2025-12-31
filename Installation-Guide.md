@@ -8,9 +8,9 @@
 ### Step-by-Step Setup
 
 1. **Clone the Repository**
-   ```bash
-   git clone [https://github.com/your-username/yuki_client.git](https://github.com/your-username/yuki_client.git)
-   cd yuki_client
+```bash
+git clone [https://github.com/your-username/yuki_client.git](https://github.com/your-username/yuki_client.git)
+cd yuki_client
 
 ```
 
