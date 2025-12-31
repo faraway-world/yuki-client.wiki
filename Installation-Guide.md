@@ -11,3 +11,22 @@
    ```bash
    git clone [https://github.com/your-username/yuki_client.git](https://github.com/your-username/yuki_client.git)
    cd yuki_client
+
+```
+
+2. **The Global Directory**
+Yuki stores all data in `~/yuki_client`. The Rust client will attempt to create these folders automatically on first run:
+* `/history`
+* `/chats`
+* `/backups`
+
+
+3. **Running the Rust Client**
+```bash
+cd rust
+cargo run --release
+
+```
+
+
+
