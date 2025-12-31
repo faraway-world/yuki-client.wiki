@@ -1,5 +1,3 @@
-# Installation Guide
-
 ### Prerequisites
 * **Inference Server:** You need [llama.cpp](https://github.com/ggerganov/llama.cpp) installed.
 * **Rust:** (For the high-performance client) Install via `rustup`.
