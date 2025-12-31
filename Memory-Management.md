@@ -1,5 +1,3 @@
-# Memory Management
-
 Yuki handles memory in three distinct stages to ensure you never lose data while keeping the model's performance high.
 
 ### 1. History (The Active Context)
