@@ -6,7 +6,6 @@ Yuki is a "Glass Box" LLM client. Unlike modern AI apps that hide everything beh
 * [[Installation Guide]]: How to get Yuki running on your system.
 * [[Memory Management]]: Understanding History, Summaries, and Backups.
 * [[Advanced Usage]]: Using SSH tunnels and custom model parameters.
-* [[Developer Reference]]: Information on the Rust and Python implementations.
 
 ---
 > "Simplicity is the ultimate sophistication." 
