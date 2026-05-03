@@ -7,7 +7,7 @@
 
 1. **Clone the Repository**
 ```bash
-git clone [https://github.com/your-username/yuki_client.git](https://github.com/your-username/yuki_client.git)
+git clone [https://github.com/faraway-world/yuki_client.git](https://github.com/faraway-world/yuki_client.git)
 cd yuki_client
 
 ```
